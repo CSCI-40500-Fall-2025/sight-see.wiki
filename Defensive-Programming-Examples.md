@@ -1,7 +1,9 @@
-# CreatePostPage
+# ImageUpload Component (Used in CreatePostPage)
 
 - Image Upload: ensure that only image files are accepted in file input 
    * [link](https://github.com/CSCI-40500-Fall-2025/sight-see/blob/d1f76c9567a83c900e7cf3ce4b45bc2eb1329645/frontend/src/components/CreatePost/ImageUpload.jsx#L2-L18)
+
+# CreatePostPage
 
 - Caption creation: allow only strings that-
    * Are between 0 and 280 characters in length
