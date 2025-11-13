@@ -1,5 +1,4 @@
-Deployment
-Deployment Links
+Deployment Links:
 
 GitHub Deployments Page: https://github.com/CSCI-40500-Fall-2025/sight-see/actions
 
