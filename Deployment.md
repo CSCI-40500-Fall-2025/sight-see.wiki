@@ -1,12 +1,12 @@
-Deployment Links:
+# Deployment Links:
 
-GitHub Deployments Page: https://github.com/CSCI-40500-Fall-2025/sight-see/actions
+- GitHub Deployments Page: https://github.com/CSCI-40500-Fall-2025/sight-see/actions
 
-Latest Deployment Run: https://github.com/CSCI-40500-Fall-2025/sight-see/actions/runs/19318837160
+- Latest Deployment Run: https://github.com/CSCI-40500-Fall-2025/sight-see/actions/runs/19318837160
 
-Frontend (Vercel): https://sight-see.vercel.app/
+- Frontend (Vercel): https://sight-see.vercel.app/
 
-Backend (Render): https://sight-see-backend.onrender.com
+- Backend (Render): https://sight-see-backend.onrender.com
 
 Continuous Deployment Setup
 
