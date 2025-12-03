@@ -1,3 +1,11 @@
+How to reach the Create Post in Our App:
+
+1. [Navigate to our deployment](https://sight-see.vercel.app/)
+2. Get past the Sign Up page by Clicking on **Sign Up** on the landing page, and then **Sign Up** again on the Sign Up page.
+3. Once on the page with the map, click the profile image on the upper corner, and then in the menu that pops up, click **Create New Post**
+4. Take a picture / Upload an image by clicking **Choose File**
+5. Once uploaded, under the image preview in the _Choose a Caption Type_ dropdown, choose **Generate a caption**
+
 # ML Component Description
 
 
